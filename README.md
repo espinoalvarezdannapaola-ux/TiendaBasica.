@@ -1,0 +1,2 @@
+# TiendaBasica.
+TiendaBasica
